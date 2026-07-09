@@ -1,0 +1,15 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color: #0b1220; background: #ffffff; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, system-ui, sans-serif; }
+button, input, textarea, select { font: inherit; }
+.gradient-text { background: linear-gradient(135deg, #111827, #2563eb 45%, #3b82f6); -webkit-background-clip: text; color: transparent; }
+.primary-gradient { background: linear-gradient(135deg, #2563eb, #3b82f6); }
+.glass { background: rgba(255,255,255,.78); backdrop-filter: blur(20px); border: 1px solid rgba(226,232,240,.75); }
+.soft-grid { background-image: linear-gradient(#e5e7eb 1px, transparent 1px), linear-gradient(90deg, #e5e7eb 1px, transparent 1px); background-size: 42px 42px; }
+.scrollbar-thin::-webkit-scrollbar { width: 8px; height: 8px; }
+.scrollbar-thin::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 999px; }
